@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html xmlns:th="http://thymeleaf.org" lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login</title>
+    <link rel="stylesheet" th:href="@{/css/output.css}">
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+    <link rel="stylesheet" th:href="@{https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.14.0/css/all.min.css}" />
+</head>
+
+<body class="bg-gray-700 h-screen">
+    <div class="container" id="container">
+        <div class="form-container sign-up-container">
+            <form th:action="@{/home}" method="post" >
+                <h1>Criar Conta</h1>
+                <span>Use seu email para cadastro</span>
+                <input type="text" placeholder="Nome" name="name" />
+                <input type="email" placeholder="Email" name="email"/>
+                <input type="password" placeholder="Senha" name="password"/>
+                <button>Sign Up</button>
+            </form>
+        </div>
+        <div class="form-container sign-in-container">
+            <form th:action="@{/home}" method="post" >
+                <h1>Sign in</h1>
+                <span>Entre com sua conta</span>
+                <input type="email" placeholder="Usuário ou email" name="email" />
+                <input type="password" placeholder="Senha" />
+                <a href="#">Forgot your password?</a>
+                <button>Sign In</button>
+            </form>
+        </div>
+        <div class="overlay-container">
+            <div class="overlay">
+                <div class="overlay-panel overlay-left">
+                    <h1>Bem vindo de volta!</h1>
+                    <p>Para continuar conectado conosco, por favor entre com suas informações pessoais</p>
+                    <button class="ghost" id="signIn">Sign In</button>
+                </div>
+                <div class="overlay-panel overlay-right">
+                    <h1>Olá, amigo!</h1>
+                    <p>Entre com seus dados pessoais</p>
+                    <button class="ghost" id="signUp">Sign Up</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script th:src="@{/js/main.js}"></script>
+</body>
+
+</html>
